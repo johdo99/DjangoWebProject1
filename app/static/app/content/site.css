@@ -1,0 +1,278 @@
+/* THEME: EcoWay - Ecological Tourism Portal */
+
+:root {
+    --primary-green: #2ecc71;
+    --dark-green: #27ae60;
+    --sky-blue: #3498db;
+    --text-dark: #2c3e50;
+    --bg-light: #f4f7f6;
+    --white: #ffffff;
+    --shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+body {
+    padding-top: 60px;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+/* Навигация */
+.navbar-custom {
+    background-color: var(--white);
+    border-bottom: 2px solid var(--primary-green);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+    .navbar-custom .navbar-brand {
+        color: var(--dark-green) !important;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+
+    .navbar-custom .nav > li > a {
+        color: var(--text-dark) !important;
+        transition: color 0.3s;
+    }
+
+        .navbar-custom .nav > li > a:hover {
+            color: var(--primary-green) !important;
+        }
+
+/* --- HERO SECTION --- */
+.hero-section {
+    background-color: #2c3e50;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1472214103451-9374bd1c798e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 120px 20px;
+    border-radius: 15px;
+    margin-bottom: 50px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+    .hero-section h1 {
+        font-size: 4em;
+        font-weight: 700;
+        margin-bottom: 15px;
+        color: #fff;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    .hero-section p {
+        font-size: 1.4em;
+        margin-bottom: 30px;
+        font-weight: 300;
+    }
+
+.btn-nature {
+    background-color: var(--primary-green);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+    .btn-nature:hover {
+        background-color: var(--dark-green);
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(46, 204, 113, 0.4);
+        color: white;
+        text-decoration: none;
+    }
+
+/* --- ФОРМЫ (ИСПРАВЛЕНО ЦЕНТРИРОВАНИЕ) --- */
+.form-eco-container {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    /* Центрирование */
+    max-width: 500px;
+    width: 100%;
+    margin: 30px auto;
+    /* Декор */
+    border-top: 5px solid var(--primary-green);
+}
+
+.form-control {
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    box-shadow: none;
+    height: 45px; /* Чуть выше стандартного для удобства */
+}
+
+    .form-control:focus {
+        border-color: var(--primary-green);
+        box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.1);
+    }
+
+/* --- ССЫЛКИ --- */
+.resource-list {
+    margin-top: 30px;
+}
+
+.resource-row {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+    border-left: 5px solid transparent;
+}
+
+    .resource-row:hover {
+        transform: translateX(10px);
+        border-left-color: var(--primary-green);
+    }
+
+.resource-icon {
+    flex: 0 0 80px;
+    height: 80px;
+    margin-right: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0f9f0;
+    border-radius: 50%;
+    font-size: 30px;
+    color: var(--dark-green);
+}
+
+.resource-content {
+    flex-grow: 1;
+}
+
+    .resource-content h3 {
+        margin-top: 0;
+        margin-bottom: 5px;
+        color: var(--dark-green);
+    }
+
+/* --- ТАБЛИЦА РАНГОВ --- */
+.rank-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    margin-top: 20px;
+}
+
+    .rank-table th {
+        text-transform: uppercase;
+        color: #95a5a6;
+        font-size: 0.85em;
+        letter-spacing: 1px;
+        padding: 10px 20px;
+        border-bottom: 2px solid #eee;
+    }
+
+    .rank-table td {
+        background: var(--white);
+        padding: 20px;
+        vertical-align: middle;
+        border-top: 1px solid #eee;
+        border-bottom: 1px solid #eee;
+    }
+
+    .rank-table tr td:first-child {
+        border-left: 1px solid #eee;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+        font-weight: bold;
+        color: var(--dark-green);
+    }
+
+    .rank-table tr td:last-child {
+        border-right: 1px solid #eee;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+    }
+
+    .rank-table tr:hover td {
+        background-color: #fffdf9;
+        border-color: var(--primary-green);
+        cursor: default;
+    }
+
+/* --- БЛОГ --- */
+.post-card {
+    background: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    margin-bottom: 30px;
+    transition: transform 0.3s;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+    .post-card:hover {
+        transform: translateY(-5px);
+    }
+
+.post-image {
+    height: 200px;
+    background-color: #e0e0e0;
+    background-size: cover;
+    background-position: center;
+}
+
+.post-content {
+    padding: 25px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.post-date {
+    font-size: 0.85rem;
+    color: #95a5a6;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.post-desc {
+    color: #7f8c8d;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+/* --- КОММЕНТАРИИ --- */
+.comment-box {
+    background: white;
+    border-left: 4px solid var(--primary-green);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 0 5px 5px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.comment-author {
+    font-weight: bold;
+    color: var(--dark-green);
+}
+
+.comment-date {
+    font-size: 0.8rem;
+    color: #999;
+    float: right;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    color: #bdc3c7;
+    padding: 20px 0;
+    border-top: 1px solid #eee;
+}

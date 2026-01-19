@@ -1,0 +1,50 @@
+{% extends "app/layout.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12">
+        <div class="form-eco-container">
+            <div class="text-center" style="margin-bottom: 20px;">
+                <i class="fa fa-compass" style="font-size: 40px; color: #2ecc71;"></i>
+            </div>
+            <h2 class="text-center">Вход в лагерь</h2>
+            <p class="text-center text-muted">С возвращением, путник!</p>
+            <hr>
+
+            <section id="loginForm">
+                <form action="." method="post">
+                    {% csrf_token %}
+
+                    <div class="form-group">
+                        <label for="id_username">Имя пользователя</label>
+                        {{ form.username }}
+                    </div>
+                    <div class="form-group">
+                        <label for="id_password">Пароль</label>
+                        {{ form.password }}
+                    </div>
+
+                    <div style="margin-top: 30px;">
+                        <input type="submit" value="Войти" class="btn btn-nature btn-block btn-lg" />
+                    </div>
+                </form>
+            </section>
+
+            <div class="text-center" style="margin-top: 20px;">
+                Еще нет палатки? <a href="{% url 'registration' %}" style="font-weight: bold;">Присоединиться</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+    {% load static %}
+<script src="{% static 'app/scripts/jquery.validate.min.js' %}"></script>
+<script>
+    $(document).ready(function () {
+        $('#loginForm input[type="text"], #loginForm input[type="password"]').addClass('form-control');
+    });
+</script>
+{% endblock %}

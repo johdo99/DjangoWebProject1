@@ -1,0 +1,38 @@
+{% extends "app/layout.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12">
+        <div class="form-eco-container">
+            <div class="text-center" style="margin-bottom: 20px;">
+                <i class="fa fa-leaf" style="font-size: 40px; color: #2ecc71;"></i>
+            </div>
+            <h2 class="text-center" style="margin-top: 0;">Присоединиться к EcoWay</h2>
+            <p class="text-center text-muted">Станьте частью нашего сообщества</p>
+            <hr>
+
+            <form method="post">
+                {% csrf_token %}
+
+                {% for field in regform %}
+                <div class="form-group">
+                    <label class="control-label">{{ field.label }}</label>
+                    {{ field }}
+                    {% if field.errors %}
+                    <div class="text-danger small">{{ field.errors }}</div>
+                    {% endif %}
+                </div>
+                {% endfor %}
+
+                <div style="margin-top: 30px;">
+                    <button type="submit" class="btn btn-nature btn-block btn-lg">Зарегистрироваться</button>
+                </div>
+            </form>
+
+            <div class="text-center" style="margin-top: 20px;">
+                Уже с нами? <a href="{% url 'login' %}" style="font-weight: bold;">Войти</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

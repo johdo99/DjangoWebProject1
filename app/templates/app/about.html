@@ -1,0 +1,64 @@
+{% extends "app/layout.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12">
+        <h2 style="border-left: 5px solid #2ecc71; padding-left: 15px;">{{ title }}</h2>
+    </div>
+</div>
+
+<div class="row" style="margin-top: 30px;">
+    <div class="col-md-6">
+        <p class="lead" style="color: #555;">{{ message }}</p>
+        <p>EcoWay — это сообщество свободных путешественников. Мы не просто ходим в походы, мы создаем культуру бережного отношения к природе. Наша цель — показать красоту мира, не оставив на нем шрамов.</p>
+
+        <br>
+        <h3 style="margin-bottom: 20px;">Система рангов</h3>
+        <p>Мы поощряем активность наших участников. Чем больше вы путешествуете и делитесь отчетами, тем выше ваш статус в клубе.</p>
+
+        <!-- Обновленная таблица -->
+        <table class="rank-table">
+            <thead>
+                <tr>
+                    <th width="30%">Ранг</th>
+                    <th width="40%">Условие получения</th>
+                    <th width="30%">Привилегии</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><i class="fa fa-user-o"></i> Новичок</td>
+                    <td>Регистрация на портале</td>
+                    <td>Доступ к комментариям</td>
+                </tr>
+                <tr>
+                    <td><i class="fa fa-compass"></i> Следопыт</td>
+                    <td>5 опубликованных отчетов</td>
+                    <td>Скидка 10% в эко-шопах</td>
+                </tr>
+                <tr>
+                    <td><i class="fa fa-tree"></i> Рейнджер</td>
+                    <td>Организация субботников</td>
+                    <td>Участие в закрытых турах</td>
+                </tr>
+                <tr>
+                    <td><i class="fa fa-mountain"></i> Гуру</td>
+                    <td>Модерация сообщества</td>
+                    <td>Личный гид-консультант</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+    <div class="col-md-5 col-md-offset-1">
+        <!-- Декоративный блок -->
+        <div style="background-color: #fff; padding: 10px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transform: rotate(2deg);">
+            <img src="https://images.unsplash.com/photo-1533240332313-0db49b459ad6?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Hiking Group" class="img-responsive img-rounded">
+            <div style="padding: 15px; text-align: center; color: #777; font-style: italic;">
+                "Горы зовут тех, чья душа им по росту."
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

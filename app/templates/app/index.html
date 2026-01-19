@@ -1,0 +1,35 @@
+{% extends "app/layout.html" %}
+
+{% block content %}
+<!-- Hero Section: Картинка задается в CSS -->
+<div class="hero-section">
+    <h1>Открой мир EcoWay</h1>
+    <p>Путешествуй осознанно. Исследуй дикие тропы. Сохраняй природу.</p>
+    <p><a href="{% url 'blog' %}" class="btn btn-nature btn-lg">Начать путешествие &raquo;</a></p>
+</div>
+
+<!-- Инфо-блоки (Это не ссылки, просто инфо) -->
+<div class="row">
+    <div class="col-md-4">
+        <div class="text-center" style="padding: 20px;">
+            <i class="fa fa-map-signs" style="font-size: 40px; color: #2ecc71; margin-bottom: 15px;"></i>
+            <h3>Маршруты</h3>
+            <p>Тысячи проверенных эко-троп для хайкинга и треккинга по всему миру.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="text-center" style="padding: 20px;">
+            <i class="fa fa-users" style="font-size: 40px; color: #3498db; margin-bottom: 15px;"></i>
+            <h3>Сообщество</h3>
+            <p>Присоединяйся к клубу единомышленников. Делись опытом и находи друзей.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="text-center" style="padding: 20px;">
+            <i class="fa fa-leaf" style="font-size: 40px; color: #27ae60; margin-bottom: 15px;"></i>
+            <h3>Экология</h3>
+            <p>Мы поддерживаем принципы "Leave No Trace". Узнай, как путешествовать без вреда.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

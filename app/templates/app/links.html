@@ -1,0 +1,57 @@
+{% extends "app/layout.html" %}
+{% load static %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-10 col-md-offset-1">
+        <h2 class="text-center" style="margin-bottom: 40px;">{{ title }}</h2>
+        <p class="text-center lead" style="margin-bottom: 50px;">{{ message }}</p>
+
+        <div class="resource-list">
+            <!-- Ресурс 1: AllTrails -->
+            <div class="resource-row">
+                <div class="resource-icon">
+                    <!-- Используем иконку FontAwesome вместо внешней картинки для надежности, или SVG -->
+                    <i class="fa fa-map" aria-hidden="true"></i>
+                </div>
+                <div class="resource-content">
+                    <h3>AllTrails</h3>
+                    <p>Самая большая коллекция детальных карт маршрутов, созданная вручную. Читайте отзывы и просматривайте фотографии от сообщества хайкеров.</p>
+                </div>
+                <div class="resource-action">
+                    <a href="https://www.alltrails.com/" target="_blank" class="btn btn-default">Открыть сайт &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Ресурс 2: WWF -->
+            <div class="resource-row">
+                <div class="resource-icon" style="color: #27ae60;">
+                    <i class="fa fa-paw" aria-hidden="true"></i>
+                </div>
+                <div class="resource-content">
+                    <h3>WWF Россия</h3>
+                    <p>Всемирный фонд дикой природы. Узнайте о природоохранных проектах в регионах вашего путешествия и как помочь сохранить леса.</p>
+                </div>
+                <div class="resource-action">
+                    <a href="https://wwf.ru/" target="_blank" class="btn btn-default">Открыть сайт &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Ресурс 3: Maps.me -->
+            <div class="resource-row">
+                <div class="resource-icon" style="color: #3498db;">
+                    <i class="fa fa-location-arrow" aria-hidden="true"></i>
+                </div>
+                <div class="resource-content">
+                    <h3>Maps.me</h3>
+                    <p>Незаменимый инструмент для туриста. Быстрые, подробные и полностью автономные карты с пошаговой навигацией.</p>
+                </div>
+                <div class="resource-action">
+                    <a href="https://maps.me/" target="_blank" class="btn btn-default">Открыть сайт &rarr;</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+{% endblock %}
