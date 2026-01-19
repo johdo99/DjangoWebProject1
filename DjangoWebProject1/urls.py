@@ -37,6 +37,5 @@ urlpatterns = [
     path('admin/', admin.site.urls),
 ]
 
-# Настройка доступа к медиа-файлам
 urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 urlpatterns += staticfiles_urlpatterns()

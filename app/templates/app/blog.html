@@ -3,18 +3,18 @@
 {% block content %}
 <h2 class="text-center" style="margin-bottom: 40px;">{{ title }}</h2>
 
-<div class="row">
+<div class="row row-flex">
     {% for post in posts %}
     <div class="col-md-6 col-lg-4" style="margin-bottom: 30px;">
         <div class="post-card">
             <div class="post-image"
-                 style="{% if post.image %}background-image: url('{{ post.image.url }}');{% else %}background-color: #eee;{% endif %}">
+                 style="{% if post.image %}background-image: url('{{ post.image.url }}'); background-size: cover;{% endif %}">
             </div>
             <div class="post-content">
                 <span class="post-date">{{ post.posted|date:"d M Y" }}</span>
                 <h3>{{ post.title }}</h3>
                 <p class="post-desc">{{ post.description }}</p>
-                <a href="{% url 'blogpost' parametr=post.id %}" class="btn btn-default btn-sm">Читать историю &rarr;</a>
+                <a href="{% url 'blogpost' parametr=post.id %}" class="btn btn-default btn-sm" style="margin-top: auto;">Читать историю &rarr;</a>
             </div>
         </div>
     </div>
